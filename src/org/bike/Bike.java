@@ -8,6 +8,17 @@ public class Bike {
 	public void speed(String speed) {
 		System.out.println("Speed of the bike: " +speed);
 	}
+	
+	public void costBike() {
+		
+
+	}
+	
+	public void bikeModel() {
+		
+
+	}
+	
 public static void main(String[] args) {
 	Bike b = new Bike();
 	b.cost(300000);
